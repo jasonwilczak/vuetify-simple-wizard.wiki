@@ -1,5 +1,5 @@
 * [API](https://github.com/jasonwilczak/vuetify-simple-wizard/wiki/API)
-  * [Component Options](https://github.com/jasonwilczak/vuetify-simple-wizard/wiki/API#component-options)
+  * [Component Properties](https://github.com/jasonwilczak/vuetify-simple-wizard/wiki/API#component-properties)
     * [developer](https://github.com/jasonwilczak/vuetify-simple-wizard/wiki/API#developer)
       * [verboseLogging](https://github.com/jasonwilczak/vuetify-simple-wizard/wiki/API#verboselogging)
       * [logger](https://github.com/jasonwilczak/vuetify-simple-wizard/wiki/API#logger)
