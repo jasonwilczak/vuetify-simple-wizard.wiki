@@ -27,4 +27,28 @@
   * Your function structure must accept one argument which will have the log message from the component
 * Default
   * Will use console.log if verboseLogging is true and no logger function is specified
+## onNext
+* Description
+  * This allows you to hook into the next button click event
+* Required: false
+* Valid Setup:
+  * `:onNext="myNextClickedFunction"`
+* Acceptable Values
+  * Any function defined in the available methods section
+  * Your function structure should accept one parameter which identifies the current page value
+  * Your function needs to return true if the user can continue, or false if not
+* Default
+  * Will automatically move the user to the next step
+## onBack
+* Description
+  * This allows you to hook into the back button click event
+* Required: false
+* Valid Setup:
+  * `:onBack="myBackClickedFunction"`
+* Acceptable Values
+  * Any function defined in the available methods section
+  * Your function structure should accept one parameter which identifies the current page value
+  * Your function needs to return true if the user can continue, or false if not
+* Default
+  * Will automatically move the user to the previous step
 # Component Methods
