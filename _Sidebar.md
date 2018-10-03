@@ -7,5 +7,5 @@
     * [onBack](https://github.com/jasonwilczak/vuetify-simple-wizard/wiki/API#onback)
   * [Component Methods](https://github.com/jasonwilczak/vuetify-simple-wizard/wiki/API#component-methods)
 * [Examples](https://github.com/jasonwilczak/vuetify-simple-wizard/wiki/Examples)
-  * [Simple](https://github.com/jasonwilczak/vuetify-simple-wizard/wiki/API#simple)
-  * [Kitchen Sink](https://github.com/jasonwilczak/vuetify-simple-wizard/wiki/API#kitchen-sink)
+  * [Simple](https://github.com/jasonwilczak/vuetify-simple-wizard/wiki/Examples#simple)
+  * [Kitchen Sink](https://github.com/jasonwilczak/vuetify-simple-wizard/wiki/Examples#kitchen-sink)
