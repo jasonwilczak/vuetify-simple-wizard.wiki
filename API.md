@@ -1,18 +1,24 @@
 # Component Properties
-## Developer - optional
-`<vuetify-simple-wizard :developer="{'verboseLogging':'true','logger':myLogger}">`
-### verboseLogging - optional
+## Developer
+* Description
+  * Use to enable developer specific features
+* Required: false
+* Valid Setup:
+  * `<vuetify-simple-wizard :developer="{'verboseLogging':'true','logger':myLogger}">`
+### verboseLogging
 * Description
   * This option is used to flag whether the internal component should write out logging from various steps and events 
+* Required: false
 * Valid setup: 
   * `:developer="{'verboseLogging':'true'}"`
 * Acceptable Values
   * 'true' or 'false'
 * Default
   * Will default to 'false' if not set
-### logger - optional
+### logger
 * Description
   * This option will take in a user defined method for logging
+* Required: false
 * Valid setup:
   * `:developer="{'verboseLogging':'true', 'logger':myLogFunction}"`
   * Note that 'verboseLogging' must be true for you to receive logs
