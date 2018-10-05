@@ -5,6 +5,7 @@
       * [logger](https://github.com/jasonwilczak/vuetify-simple-wizard/wiki/API#logger)
     * [onNext](https://github.com/jasonwilczak/vuetify-simple-wizard/wiki/API#onnext)
     * [onBack](https://github.com/jasonwilczak/vuetify-simple-wizard/wiki/API#onback)
+    * [steps](https://github.com/jasonwilczak/vuetify-simple-wizard/wiki/API#steps)
   * [Component Methods](https://github.com/jasonwilczak/vuetify-simple-wizard/wiki/API#component-methods)
 * [Examples](https://github.com/jasonwilczak/vuetify-simple-wizard/wiki/Examples)
   * [Simple](https://github.com/jasonwilczak/vuetify-simple-wizard/wiki/Examples#simple)
