@@ -51,4 +51,12 @@
   * Your function needs to return true if the user can continue, or false if not
 * Default
   * Will automatically move the user to the previous step
+## steps
+* Description
+  * This holds the information about each step in the wizard
+* Required: true
+* Valid Setup:
+  * `:steps="mySteps"`
+* Acceptable Values
+  * An array of objects:  `mySteps: [{label,slot,options:{previousStepLabel,nextStepLabel},nonLinear}]`
 # Component Methods
