@@ -59,6 +59,20 @@
   * `:steps="mySteps"`
 * Acceptable Values
   * An array of objects:  `mySteps: [{label,slot,options:{previousStepLabel,nextStepLabel},nonLinear,validate}]`
+### step properties
+* [_string_] [**req**] label
+  * This will indicate what is shown for the text near the step number
+* [_string_] [**req**] slot
+  * This identifies the step page elements in your HTML (see examples)
+* [_string_] [opt] options.previousStepLabel
+  * What to show on the previous/back button
+* [_string_] [opt] options.nextStepLabel
+  * What to show on the next button
+* [_boolean_] [opt] nonLinear
+  * Indicates if a step can be jumped to by clicking on it (true)
+  * Defaults to _false_
+* [_function_] [opt] validate
+  * An optional function to check a step when it's skipped over or a previous step to see if it's complete or not.  If this is set and false is return, the step will show an exclamation point in place of the number in the header section.
 ## scrollToTopOnStepChange
 * Description
   * This is 'true' by default and will make your wizard scroll to the top when the step is changed
