@@ -97,6 +97,7 @@ export default {
         {
           label: 'Twist Gears',
           slot: 'page3',
+          validate: () => { console.log('failure'); return false; } //will always fail and log out, add your own logic here to determine if this step is all set from the users perspective
         },
         {
           label: 'Define Terrain',
