@@ -58,7 +58,7 @@
 * Valid Setup:
   * `:steps="mySteps"`
 * Acceptable Values
-  * An array of objects:  `mySteps: [{label,slot,options:{previousStepLabel,nextStepLabel},nonLinear}]`
+  * An array of objects:  `mySteps: [{label,slot,options:{previousStepLabel,nextStepLabel},nonLinear,validate}]`
 ## scrollToTopOnStepChange
 * Description
   * This is 'true' by default and will make your wizard scroll to the top when the step is changed
